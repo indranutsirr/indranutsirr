@@ -27,7 +27,7 @@ Halo! Gua **Muhammad Raihan Fatah**, mahasiswa **Teknik Perkeretaapian Universit
 
 | Kode KA | Layanan / Proyek | Rute (Platform & Stack) | Status |
 | :--- | :--- | :--- | :--- |
-| **KA 102** | [**DompetKita**](https://github.com/indranutsirr/DompetKita) | Android • Offline-First • Personal Finance & Market Tracker | `OPERATIONAL (v1.0.2)` |
+| **KA 102** | [**DompetKita**](https://github.com/indranutsirr/DompetKita) | Android • Offline-First • Personal Finance & Market Tracker | `OPERATIONAL (v1.1.0)` |
 
 </div>
 
